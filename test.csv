@@ -1,0 +1,201 @@
+row_id,body,rule,subreddit
+2000,Test comment 0 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2001,Test comment 1 for rule: Stay on topic,Stay on topic,r/technology
+2002,Test comment 2 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2003,Test comment 3 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2004,Test comment 4 for rule: No spam or self-promotion,No spam or self-promotion,r/AskReddit
+2005,Test comment 5 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2006,Test comment 6 for rule: Stay on topic,Stay on topic,r/AskReddit
+2007,Test comment 7 for rule: Stay on topic,Stay on topic,r/worldnews
+2008,Test comment 8 for rule: Stay on topic,Stay on topic,r/technology
+2009,Test comment 9 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2010,Test comment 10 for rule: Be respectful and civil,Be respectful and civil,r/entertainment
+2011,Test comment 11 for rule: Stay on topic,Stay on topic,r/science
+2012,Test comment 12 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2013,Test comment 13 for rule: Stay on topic,Stay on topic,r/AskReddit
+2014,Test comment 14 for rule: Stay on topic,Stay on topic,r/politics
+2015,Test comment 15 for rule: Stay on topic,Stay on topic,r/technology
+2016,Test comment 16 for rule: Be respectful and civil,Be respectful and civil,r/technology
+2017,Test comment 17 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2018,Test comment 18 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2019,Test comment 19 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2020,Test comment 20 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2021,Test comment 21 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2022,Test comment 22 for rule: Stay on topic,Stay on topic,r/worldnews
+2023,Test comment 23 for rule: Be respectful and civil,Be respectful and civil,r/entertainment
+2024,Test comment 24 for rule: No personal attacks or harassment,No personal attacks or harassment,r/AskReddit
+2025,Test comment 25 for rule: Stay on topic,Stay on topic,r/science
+2026,Test comment 26 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2027,Test comment 27 for rule: Stay on topic,Stay on topic,r/technology
+2028,Test comment 28 for rule: No spam or self-promotion,No spam or self-promotion,r/AskReddit
+2029,Test comment 29 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2030,Test comment 30 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2031,Test comment 31 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2032,Test comment 32 for rule: No personal attacks or harassment,No personal attacks or harassment,r/politics
+2033,Test comment 33 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2034,Test comment 34 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2035,Test comment 35 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2036,Test comment 36 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2037,Test comment 37 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2038,Test comment 38 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2039,Test comment 39 for rule: Be respectful and civil,Be respectful and civil,r/technology
+2040,Test comment 40 for rule: Stay on topic,Stay on topic,r/politics
+2041,Test comment 41 for rule: No personal attacks or harassment,No personal attacks or harassment,r/AskReddit
+2042,Test comment 42 for rule: Stay on topic,Stay on topic,r/technology
+2043,Test comment 43 for rule: Stay on topic,Stay on topic,r/entertainment
+2044,Test comment 44 for rule: Stay on topic,Stay on topic,r/technology
+2045,Test comment 45 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2046,Test comment 46 for rule: Be respectful and civil,Be respectful and civil,r/technology
+2047,Test comment 47 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2048,Test comment 48 for rule: Be respectful and civil,Be respectful and civil,r/science
+2049,Test comment 49 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2050,Test comment 50 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2051,Test comment 51 for rule: Stay on topic,Stay on topic,r/AskReddit
+2052,Test comment 52 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2053,Test comment 53 for rule: Be respectful and civil,Be respectful and civil,r/technology
+2054,Test comment 54 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2055,Test comment 55 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2056,Test comment 56 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2057,Test comment 57 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2058,Test comment 58 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2059,Test comment 59 for rule: No personal attacks or harassment,No personal attacks or harassment,r/science
+2060,Test comment 60 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2061,Test comment 61 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2062,Test comment 62 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2063,Test comment 63 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2064,Test comment 64 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2065,Test comment 65 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2066,Test comment 66 for rule: Be respectful and civil,Be respectful and civil,r/entertainment
+2067,Test comment 67 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2068,Test comment 68 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2069,Test comment 69 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2070,Test comment 70 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2071,Test comment 71 for rule: Stay on topic,Stay on topic,r/politics
+2072,Test comment 72 for rule: No personal attacks or harassment,No personal attacks or harassment,r/science
+2073,Test comment 73 for rule: No personal attacks or harassment,No personal attacks or harassment,r/worldnews
+2074,Test comment 74 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2075,Test comment 75 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2076,Test comment 76 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2077,Test comment 77 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2078,Test comment 78 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2079,Test comment 79 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2080,Test comment 80 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2081,Test comment 81 for rule: No spam or self-promotion,No spam or self-promotion,r/AskReddit
+2082,Test comment 82 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2083,Test comment 83 for rule: Stay on topic,Stay on topic,r/technology
+2084,Test comment 84 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2085,Test comment 85 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2086,Test comment 86 for rule: No personal attacks or harassment,No personal attacks or harassment,r/worldnews
+2087,Test comment 87 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2088,Test comment 88 for rule: Be respectful and civil,Be respectful and civil,r/science
+2089,Test comment 89 for rule: Be respectful and civil,Be respectful and civil,r/entertainment
+2090,Test comment 90 for rule: Stay on topic,Stay on topic,r/entertainment
+2091,Test comment 91 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2092,Test comment 92 for rule: Stay on topic,Stay on topic,r/entertainment
+2093,Test comment 93 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2094,Test comment 94 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2095,Test comment 95 for rule: No spam or self-promotion,No spam or self-promotion,r/AskReddit
+2096,Test comment 96 for rule: Stay on topic,Stay on topic,r/worldnews
+2097,Test comment 97 for rule: Stay on topic,Stay on topic,r/science
+2098,Test comment 98 for rule: No personal attacks or harassment,No personal attacks or harassment,r/science
+2099,Test comment 99 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2100,Test comment 100 for rule: No personal attacks or harassment,No personal attacks or harassment,r/AskReddit
+2101,Test comment 101 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2102,Test comment 102 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2103,Test comment 103 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2104,Test comment 104 for rule: Stay on topic,Stay on topic,r/worldnews
+2105,Test comment 105 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2106,Test comment 106 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2107,Test comment 107 for rule: Be respectful and civil,Be respectful and civil,r/science
+2108,Test comment 108 for rule: Stay on topic,Stay on topic,r/technology
+2109,Test comment 109 for rule: Stay on topic,Stay on topic,r/AskReddit
+2110,Test comment 110 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2111,Test comment 111 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2112,Test comment 112 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2113,Test comment 113 for rule: Stay on topic,Stay on topic,r/AskReddit
+2114,Test comment 114 for rule: No personal attacks or harassment,No personal attacks or harassment,r/science
+2115,Test comment 115 for rule: Be respectful and civil,Be respectful and civil,r/entertainment
+2116,Test comment 116 for rule: Stay on topic,Stay on topic,r/worldnews
+2117,Test comment 117 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2118,Test comment 118 for rule: Stay on topic,Stay on topic,r/technology
+2119,Test comment 119 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2120,Test comment 120 for rule: No personal attacks or harassment,No personal attacks or harassment,r/science
+2121,Test comment 121 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2122,Test comment 122 for rule: Stay on topic,Stay on topic,r/science
+2123,Test comment 123 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2124,Test comment 124 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2125,Test comment 125 for rule: Be respectful and civil,Be respectful and civil,r/science
+2126,Test comment 126 for rule: Stay on topic,Stay on topic,r/AskReddit
+2127,Test comment 127 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2128,Test comment 128 for rule: Stay on topic,Stay on topic,r/politics
+2129,Test comment 129 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2130,Test comment 130 for rule: Stay on topic,Stay on topic,r/entertainment
+2131,Test comment 131 for rule: Stay on topic,Stay on topic,r/technology
+2132,Test comment 132 for rule: Be respectful and civil,Be respectful and civil,r/science
+2133,Test comment 133 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2134,Test comment 134 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2135,Test comment 135 for rule: Be respectful and civil,Be respectful and civil,r/AskReddit
+2136,Test comment 136 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2137,Test comment 137 for rule: Stay on topic,Stay on topic,r/technology
+2138,Test comment 138 for rule: Stay on topic,Stay on topic,r/science
+2139,Test comment 139 for rule: No personal attacks or harassment,No personal attacks or harassment,r/science
+2140,Test comment 140 for rule: Stay on topic,Stay on topic,r/politics
+2141,Test comment 141 for rule: Stay on topic,Stay on topic,r/entertainment
+2142,Test comment 142 for rule: Be respectful and civil,Be respectful and civil,r/science
+2143,Test comment 143 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2144,Test comment 144 for rule: No personal attacks or harassment,No personal attacks or harassment,r/politics
+2145,Test comment 145 for rule: No spam or self-promotion,No spam or self-promotion,r/politics
+2146,Test comment 146 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2147,Test comment 147 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2148,Test comment 148 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2149,Test comment 149 for rule: Stay on topic,Stay on topic,r/entertainment
+2150,Test comment 150 for rule: Stay on topic,Stay on topic,r/politics
+2151,Test comment 151 for rule: Stay on topic,Stay on topic,r/politics
+2152,Test comment 152 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2153,Test comment 153 for rule: No personal attacks or harassment,No personal attacks or harassment,r/worldnews
+2154,Test comment 154 for rule: Be respectful and civil,Be respectful and civil,r/science
+2155,Test comment 155 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2156,Test comment 156 for rule: Stay on topic,Stay on topic,r/science
+2157,Test comment 157 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2158,Test comment 158 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2159,Test comment 159 for rule: Stay on topic,Stay on topic,r/AskReddit
+2160,Test comment 160 for rule: No personal attacks or harassment,No personal attacks or harassment,r/worldnews
+2161,Test comment 161 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2162,Test comment 162 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2163,Test comment 163 for rule: No spam or self-promotion,No spam or self-promotion,r/AskReddit
+2164,Test comment 164 for rule: Stay on topic,Stay on topic,r/technology
+2165,Test comment 165 for rule: No spam or self-promotion,No spam or self-promotion,r/science
+2166,Test comment 166 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2167,Test comment 167 for rule: Stay on topic,Stay on topic,r/worldnews
+2168,Test comment 168 for rule: Be respectful and civil,Be respectful and civil,r/politics
+2169,Test comment 169 for rule: Stay on topic,Stay on topic,r/science
+2170,Test comment 170 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2171,Test comment 171 for rule: Stay on topic,Stay on topic,r/politics
+2172,Test comment 172 for rule: No personal attacks or harassment,No personal attacks or harassment,r/AskReddit
+2173,Test comment 173 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2174,Test comment 174 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2175,Test comment 175 for rule: Stay on topic,Stay on topic,r/worldnews
+2176,Test comment 176 for rule: Stay on topic,Stay on topic,r/entertainment
+2177,Test comment 177 for rule: Stay on topic,Stay on topic,r/entertainment
+2178,Test comment 178 for rule: No personal attacks or harassment,No personal attacks or harassment,r/politics
+2179,Test comment 179 for rule: Stay on topic,Stay on topic,r/worldnews
+2180,Test comment 180 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2181,Test comment 181 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2182,Test comment 182 for rule: No spam or self-promotion,No spam or self-promotion,r/technology
+2183,Test comment 183 for rule: Stay on topic,Stay on topic,r/worldnews
+2184,Test comment 184 for rule: No personal attacks or harassment,No personal attacks or harassment,r/entertainment
+2185,Test comment 185 for rule: Stay on topic,Stay on topic,r/politics
+2186,Test comment 186 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2187,Test comment 187 for rule: Be respectful and civil,Be respectful and civil,r/entertainment
+2188,Test comment 188 for rule: No personal attacks or harassment,No personal attacks or harassment,r/worldnews
+2189,Test comment 189 for rule: No personal attacks or harassment,No personal attacks or harassment,r/politics
+2190,Test comment 190 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2191,Test comment 191 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2192,Test comment 192 for rule: Stay on topic,Stay on topic,r/entertainment
+2193,Test comment 193 for rule: No personal attacks or harassment,No personal attacks or harassment,r/technology
+2194,Test comment 194 for rule: Stay on topic,Stay on topic,r/politics
+2195,Test comment 195 for rule: No spam or self-promotion,No spam or self-promotion,r/worldnews
+2196,Test comment 196 for rule: Be respectful and civil,Be respectful and civil,r/worldnews
+2197,Test comment 197 for rule: Stay on topic,Stay on topic,r/worldnews
+2198,Test comment 198 for rule: No spam or self-promotion,No spam or self-promotion,r/entertainment
+2199,Test comment 199 for rule: No spam or self-promotion,No spam or self-promotion,r/science
